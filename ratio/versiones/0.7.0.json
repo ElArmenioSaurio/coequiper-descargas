@@ -1,0 +1,19 @@
+{
+  "version": "0.7.0",
+  "notes": "Ratio 0.7.0",
+  "pub_date": "2026-11-12T04:27:51Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzN4dmZxYWxPS2ZxOXQ4ZTRZZmtUZWJlZkk0cWl1dWdtY0FjdVQrNVlEU2p1c0s3M3FCa1hoQ05EVkkrTkYzZC9aaEk0SGZmQWtiQTZIc3ErbUlaY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDU3NjY4CWZpbGU6UmF0aW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4wCkxsYXJWYTk2T2ZST05GaDhXaElmTlRLYitFaHZueXRPTk1LdXl1b2tvWGtVeE5KUnJ0VFFHYnhCRU9rSUNLeU16NXJvOFhROVlaMFNSSEgyVzNoNkRRPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/1199bcbea9fe826f3cb28821651df33a2ff2460b/ratio/actualizacion/Ratio-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzN4dmZxYWxPS2ZxOXQ4ZTRZZmtUZWJlZkk0cWl1dWdtY0FjdVQrNVlEU2p1c0s3M3FCa1hoQ05EVkkrTkYzZC9aaEk0SGZmQWtiQTZIc3ErbUlaY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDU3NjY4CWZpbGU6UmF0aW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4wCkxsYXJWYTk2T2ZST05GaDhXaElmTlRLYitFaHZueXRPTk1LdXl1b2tvWGtVeE5KUnJ0VFFHYnhCRU9rSUNLeU16NXJvOFhROVlaMFNSSEgyVzNoNkRRPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/1199bcbea9fe826f3cb28821651df33a2ff2460b/ratio/actualizacion/Ratio-Mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNy91OVZzdWJ0cEhjMDlQQkQ5ZkFQMkRHZDNUM2d6ZGtITE5FNlJPSyt1WFNpNDBNdE43bFhOaTJyWDlDUXpEWlI5dVJnbUVZUFFURFJMMFA4SWY0Y1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg3MjEwCWZpbGU6UmF0aW9fMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnMwTER5TXljaFA1N0hVS2ovamY3K3RwZlZnZHB3ditBdnJtNGR5cVNFaTM4eGtNZ2tTOFVIeVlUVXptZVZWNzlweS9kdU9VMXBzWjlZQ3lnbHhudUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/015f7e490a3a7f74076210fc4adf5ce1355fa04b/ratio/Ratio-Windows.exe"
+    }
+  }
+}
