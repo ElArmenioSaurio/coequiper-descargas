@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "notes": "Diameter 2.6.0",
-  "pub_date": "2026-12-07T18:41:55Z",
+  "version": "2.6.1",
+  "notes": "Diameter 2.6.1",
+  "pub_date": "2026-12-07T19:59:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzhMY0FUTm1sa3ZqWVlENk8wKzNEOUxPNnpHbGVtaFRJK0t6Zlk0ck9PS3I2NDBZc3RUVktEa01hT2prZCtPZStGNjdsUzFwR0R6U0FaV3NxdVI3OVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcyNjA4CWZpbGU6RGlhbWV0ZXJfMi42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNi4wCmlCWWFaU0llYy9FczBveHlUZ3ZHU0lVc01qMVpDU2hxOU1HdWFIcWJXaXZpNG9TMG1ETExvVFVpT2l4NUUzUEV0VHlJWE1jOVB6ZW1pbyswOWFuaURBPT0K",
-      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/4b14d8ead48ee1141a23c66279757233af020c79/diameter/Diameter-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzI0VzZCb3FPTCsyaTVLNE50MGhNMEtzVFduTnZFSGdEcjYxZWZmTXJ5bFFtandINkFRSlZ2cE50YzA4UlVEV3RES29LMDhLaWI4YXRDQ1NMNWd6UFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjczNTkxCWZpbGU6RGlhbWV0ZXJfMi42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNi4xCjNNMmZkbjcrWE5kR1VUVHdacnduRjAyTmMxQTlZNmxES1NDY3A4cVRZN2xibjNEM3JPYmdERHpxK0hXRkQrUkUxaXRYQlhpOTFhMU5EZEYrZi9rZ0RRPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/6821ff311f03c9becc6fdcfb050ab0cad9cbe180/diameter/Diameter-Windows.exe"
     }
   }
 }
