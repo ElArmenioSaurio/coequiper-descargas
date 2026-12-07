@@ -1,0 +1,11 @@
+{
+  "version": "2.5.1",
+  "notes": "Diameter 2.5.1",
+  "pub_date": "2026-12-07T17:00:11Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXN3hZdnN1bE1UV1hrUnhTMFdOZlN0SFkzSXJqM0lISThPVmxxOFVxcnBucWJmSFhvY21ma1ZyV09Hb1BTaThFTCtnMFVscW5seEpKdFBmM0pLUkMxd3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyODA4CWZpbGU6RGlhbWV0ZXJfMi41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xCmlLU3k0bnpBVVVLcjB0VHVkZ2h5OFVSc2FTdXF1T0liUU4zTDNwZGE3NGx6SFphN3dmNW0yb0djUnJYV0dEY29xTzhoZDFEaTY0ZDVjSGxjM0lBekRBPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/fcf1c923a8f1ae22956140e7798878669237199b/diameter/Diameter-Windows.exe"
+    }
+  }
+}

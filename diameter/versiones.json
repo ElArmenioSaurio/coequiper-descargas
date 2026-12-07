@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.5.1",
+    "fecha": "2026-12-07T17:00:11Z",
+    "plataformas": [
+      "windows-x86_64"
+    ]
+  },
+  {
     "version": "2.5.0",
     "fecha": "2026-11-16T04:05:55Z",
     "plataformas": [
