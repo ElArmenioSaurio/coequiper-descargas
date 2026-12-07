@@ -1,0 +1,11 @@
+{
+  "version": "7.18.0",
+  "notes": "Coequiper 7.18.0",
+  "pub_date": "2026-12-07T16:54:22Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzE1TlJ0SDlUVWxLbUpTNmxjY1I4RDNSYm0zeHhZVEU1REE0dysxeGF4Zkg0ZEFscUVlZjd6TlZSUitRZ1BWMWsxa3BoUThiSzM4ejBvM2ZGNzAzNndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyNDU5CWZpbGU6Q29lcXVpcGVyXzcuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Ny4xOC4wCjRNTkJJa0Y3VlZUYjFBelowOXdjV2RqM0pRb3llUGdORHFiNUdVMGJiNGFKbnJ6OWZVWHBwWHNKZHBvVXhRbkZPeS9hQXJKY0pDSDdhNnB6RlJVL0J3PT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/d31a29a8133498bf3d1e26e995e02a586ad32109/Coequiper-Windows.exe"
+    }
+  }
+}

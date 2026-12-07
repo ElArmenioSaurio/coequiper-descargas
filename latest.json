@@ -1,19 +1,11 @@
 {
-  "version": "7.17.3",
-  "notes": "Coequiper 7.17.3",
-  "pub_date": "2026-11-18T04:24:01Z",
+  "version": "7.18.0",
+  "notes": "Coequiper 7.18.0",
+  "pub_date": "2026-12-07T16:54:22Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzhQRk45c1JBeUF2T0lPYTc2U3dENmU4TmdSSjNtV29SUEdYL3JHRG0zN0MwOXdOd2w0ZmtMTzlzejJIVUt4VDZKc2dJUU1iZnlVNEROVEh3WTdrbUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTc1ODM1CWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE3LjMKRTlkbDBzc1hBK0NEQ3NnUG1vNzJ3YlB1bmdlMXRHYSt4M3N3SVoyN1gzdGFGbHpPemM5bW9xbVZmZmJoYy9uVTFzZjkwVHpvdzdUSlErK20vSU5VQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/5a94613c0477c0c8f95728ac31da60822721a78f/actualizacion/Coequiper-Mac.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzhQRk45c1JBeUF2T0lPYTc2U3dENmU4TmdSSjNtV29SUEdYL3JHRG0zN0MwOXdOd2w0ZmtMTzlzejJIVUt4VDZKc2dJUU1iZnlVNEROVEh3WTdrbUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTc1ODM1CWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE3LjMKRTlkbDBzc1hBK0NEQ3NnUG1vNzJ3YlB1bmdlMXRHYSt4M3N3SVoyN1gzdGFGbHpPemM5bW9xbVZmZmJoYy9uVTFzZjkwVHpvdzdUSlErK20vSU5VQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/5a94613c0477c0c8f95728ac31da60822721a78f/actualizacion/Coequiper-Mac.app.tar.gz"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXN3pKOFhLL29PUmhPYUFsRnpORXF2SVkvSGkvTFRQREtWQ2NVWng0MEVSNFNTSithY0pjWDZrOTNVU3d4OHlCa2Rvd2NsZXRiOGVYRnJxSGh0Q2xpVEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA0MDMxCWZpbGU6Q29lcXVpcGVyXzcuMTcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Ny4xNy4zCllNa1BCaVZYNGJSa3o5dCtqVGZHbHgxWTRabjRkR2ZtRlEvMUdNUWZhcWhFNWtzV0lUOXh6UjQwbnlGam5MZjhIQmgzNDVMZ1cveVphekpDa0p6ckRnPT0K",
-      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/21729718aa607145860c6582d3e84efdf81aceaf/Coequiper-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzE1TlJ0SDlUVWxLbUpTNmxjY1I4RDNSYm0zeHhZVEU1REE0dysxeGF4Zkg0ZEFscUVlZjd6TlZSUitRZ1BWMWsxa3BoUThiSzM4ejBvM2ZGNzAzNndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyNDU5CWZpbGU6Q29lcXVpcGVyXzcuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Ny4xOC4wCjRNTkJJa0Y3VlZUYjFBelowOXdjV2RqM0pRb3llUGdORHFiNUdVMGJiNGFKbnJ6OWZVWHBwWHNKZHBvVXhRbkZPeS9hQXJKY0pDSDdhNnB6RlJVL0J3PT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/d31a29a8133498bf3d1e26e995e02a586ad32109/Coequiper-Windows.exe"
     }
   }
 }
