@@ -6,6 +6,14 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzI0VzZCb3FPTCsyaTVLNE50MGhNMEtzVFduTnZFSGdEcjYxZWZmTXJ5bFFtandINkFRSlZ2cE50YzA4UlVEV3RES29LMDhLaWI4YXRDQ1NMNWd6UFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjczNTkxCWZpbGU6RGlhbWV0ZXJfMi42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNi4xCjNNMmZkbjcrWE5kR1VUVHdacnduRjAyTmMxQTlZNmxES1NDY3A4cVRZN2xibjNEM3JPYmdERHpxK0hXRkQrUkUxaXRYQlhpOTFhMU5EZEYrZi9rZ0RRPT0K",
       "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/6821ff311f03c9becc6fdcfb050ab0cad9cbe180/diameter/Diameter-Windows.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzFMSE10bmtxc3hpUGpwNk1VYVh0TGE5aGVDdEIwK08zVW1GYVkwbm5TNGlmMGxpVzVQWEI5REVjbGs1TnAyaDUxdVBORTZFS3VWRG5zWkI1VXMwT2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgxNjk1CWZpbGU6RGlhbWV0ZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuNi4xCkJsZTJXMXJKSUU4TkdHZGJtL1BQNGFVbEVCb292YU5KTDEvRHplalE5a3poc3dyWEpOeFcwZlh1K0ZKcmFvTExkV2JxaTFkeW14cDUyWGZWSkdoZ0F3PT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/88c0f8222126a8dd52ce958052eb858ee4fa4c52/diameter/actualizacion/Diameter-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzFMSE10bmtxc3hpUGpwNk1VYVh0TGE5aGVDdEIwK08zVW1GYVkwbm5TNGlmMGxpVzVQWEI5REVjbGs1TnAyaDUxdVBORTZFS3VWRG5zWkI1VXMwT2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgxNjk1CWZpbGU6RGlhbWV0ZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuNi4xCkJsZTJXMXJKSUU4TkdHZGJtL1BQNGFVbEVCb292YU5KTDEvRHplalE5a3poc3dyWEpOeFcwZlh1K0ZKcmFvTExkV2JxaTFkeW14cDUyWGZWSkdoZ0F3PT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/88c0f8222126a8dd52ce958052eb858ee4fa4c52/diameter/actualizacion/Diameter-Mac.app.tar.gz"
     }
   }
 }

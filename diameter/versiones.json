@@ -3,6 +3,8 @@
     "version": "2.6.1",
     "fecha": "2026-12-07T19:59:54Z",
     "plataformas": [
+      "darwin-aarch64",
+      "darwin-x86_64",
       "windows-x86_64"
     ]
   },
