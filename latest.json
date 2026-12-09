@@ -6,6 +6,14 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXN3pYZmR2MXh2dm1Bb0VGZUlSai9yc20vWmlLZk9Ld0JncUtmakY0elVrdHE2RGtSRDNjYmRGT0EvY0ZpYXZPUnNNWVFUSHZpUm94N3RMOU1TNStraXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcyODQwCWZpbGU6Q29lcXVpcGVyXzcuMTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Ny4xOS4wCnJlakxyejFNL3NCUjNHQ0JNVkwxTit6c21yTFUrbEl0dGd5Y05qdUc2V2Z2cmthTW5KZUxpVUZDOWlKM3IwZ1JEVW5nY0ZaT0h5Z21QbFZjSlZXOUFRPT0K",
       "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/325403b2dcec9e1dd0d09ba394deb6a05260c6be/Coequiper-Windows.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNys4dGR5NWNtL25KWWFCZWxnR01zcHViVDVhY040QTZCT1JEZzJ0bjUvaXVKVURvdUFKUVVBOUNsUVdvekRBQzhySUtHOVVLSitpTTAzMDdkUXk2NUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgxOTQ3CWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE5LjAKdlFxMWRiWnlQbXd4NENMbkI5N0IvMVlNQkxYWVZKeTFiZVhkY2ZlbU5IUGVuTFNoOXU5N005SDI3aWplUktFYzE3TWJsQkd6d1doZXVlTS9KU3lLQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/d5e1eeb0a4fbef579fc72678cda420f453199bf1/actualizacion/Coequiper-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNys4dGR5NWNtL25KWWFCZWxnR01zcHViVDVhY040QTZCT1JEZzJ0bjUvaXVKVURvdUFKUVVBOUNsUVdvekRBQzhySUtHOVVLSitpTTAzMDdkUXk2NUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgxOTQ3CWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE5LjAKdlFxMWRiWnlQbXd4NENMbkI5N0IvMVlNQkxYWVZKeTFiZVhkY2ZlbU5IUGVuTFNoOXU5N005SDI3aWplUktFYzE3TWJsQkd6d1doZXVlTS9KU3lLQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/d5e1eeb0a4fbef579fc72678cda420f453199bf1/actualizacion/Coequiper-Mac.app.tar.gz"
     }
   }
 }
