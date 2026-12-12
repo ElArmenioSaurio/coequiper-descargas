@@ -1,0 +1,15 @@
+{
+  "version": "0.1.1",
+  "notes": "Quentin 0.1.1",
+  "pub_date": "2026-12-12T18:41:49Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzJyVzZZR3poVlFXNGlDN0FnUFpjS21UbndnakRLSUxuZTlXSkM4SGV6d2ZPUFBzNnRWV0lYMjlSdHliTUtIUFQ1VmgrTmRsZUd3VE1DQ0I2aUdPT1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwOTAzCWZpbGU6UXVlbnRpbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKYkoxeHozRk1rb2tXZkdtMnBEcGRmTERYUjhYd290R3JBK3ZaTjQ0VDhWeTZ2clFrT0JNWGIvVmZUeHZwUWk1UHVEQkVCSmlvb2ZIU0ZGUW1ZSitKRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/00bc10c91836e70a2e07837fe71f8424d4dec63c/quentin/actualizacion/Quentin-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzJyVzZZR3poVlFXNGlDN0FnUFpjS21UbndnakRLSUxuZTlXSkM4SGV6d2ZPUFBzNnRWV0lYMjlSdHliTUtIUFQ1VmgrTmRsZUd3VE1DQ0I2aUdPT1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwOTAzCWZpbGU6UXVlbnRpbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKYkoxeHozRk1rb2tXZkdtMnBEcGRmTERYUjhYd290R3JBK3ZaTjQ0VDhWeTZ2clFrT0JNWGIvVmZUeHZwUWk1UHVEQkVCSmlvb2ZIU0ZGUW1ZSitKRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/00bc10c91836e70a2e07837fe71f8424d4dec63c/quentin/actualizacion/Quentin-Mac.app.tar.gz"
+    }
+  }
+}
