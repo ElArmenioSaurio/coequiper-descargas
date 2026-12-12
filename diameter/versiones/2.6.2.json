@@ -1,0 +1,15 @@
+{
+  "version": "2.6.2",
+  "notes": "Diameter 2.6.2",
+  "pub_date": "2026-12-12T18:27:13Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXN3c4UkpERHVqK0wzcWlXQjZuK0o4UGlOS0xEZVRzdFpFelhSbTVQb2NDN296TkxiTDNsSC9CQWFmRHgwWWY0WGFacmh6NXZwNnlOSzhNd09NSWZCeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwMDAxCWZpbGU6RGlhbWV0ZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuNi4yCnc0OGxVT280L0JqcmNDSDMyd1VDTE1aSjR6Y3lSaHZNRzBBMVFoSEZMRHROa2pvSlRhV0lTeVMxMUtIZVFjQzVJQkFNYi9sdFBzUlZlTVlkVnEwY0RnPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/8043cf02aeddf95d1c3df7baf1f0f4724c5f404f/diameter/actualizacion/Diameter-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXN3c4UkpERHVqK0wzcWlXQjZuK0o4UGlOS0xEZVRzdFpFelhSbTVQb2NDN296TkxiTDNsSC9CQWFmRHgwWWY0WGFacmh6NXZwNnlOSzhNd09NSWZCeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwMDAxCWZpbGU6RGlhbWV0ZXIuYXBwLnRhci5negl2ZXJzaW9uOjIuNi4yCnc0OGxVT280L0JqcmNDSDMyd1VDTE1aSjR6Y3lSaHZNRzBBMVFoSEZMRHROa2pvSlRhV0lTeVMxMUtIZVFjQzVJQkFNYi9sdFBzUlZlTVlkVnEwY0RnPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/8043cf02aeddf95d1c3df7baf1f0f4724c5f404f/diameter/actualizacion/Diameter-Mac.app.tar.gz"
+    }
+  }
+}
