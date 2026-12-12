@@ -1,0 +1,15 @@
+{
+  "version": "7.19.1",
+  "notes": "Coequiper 7.19.1",
+  "pub_date": "2026-12-12T18:32:09Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzhZQ2k0UWhMS01hZzhMNXkzam5Ia2Y2UTJUUnR6cm9ZMUpBU2tCUDhTM2JBNEZqMFZESDl1Y3ZwOTVGZUlveXQ3RjQzT05PTFp6RUlUNGF0WS8rZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwMzIzCWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE5LjEKcFpWVXAxT1pPK1FkanVva1UrSHozSzdrOGZabGVISEtNdGNJOE5oNVRXT1lxZloyTlZNcWhsYkR5b202S09CaUlxUGtGRnVISzdIL05PMWo3QlZqQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/e815fd8d669049cfac04866045411d8887318ec4/actualizacion/Coequiper-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzhZQ2k0UWhMS01hZzhMNXkzam5Ia2Y2UTJUUnR6cm9ZMUpBU2tCUDhTM2JBNEZqMFZESDl1Y3ZwOTVGZUlveXQ3RjQzT05PTFp6RUlUNGF0WS8rZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwMzIzCWZpbGU6Q29lcXVpcGVyLmFwcC50YXIuZ3oJdmVyc2lvbjo3LjE5LjEKcFpWVXAxT1pPK1FkanVva1UrSHozSzdrOGZabGVISEtNdGNJOE5oNVRXT1lxZloyTlZNcWhsYkR5b202S09CaUlxUGtGRnVISzdIL05PMWo3QlZqQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/e815fd8d669049cfac04866045411d8887318ec4/actualizacion/Coequiper-Mac.app.tar.gz"
+    }
+  }
+}
