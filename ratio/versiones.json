@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.7.1",
+    "fecha": "2026-12-12T18:37:02Z",
+    "plataformas": [
+      "darwin-aarch64",
+      "darwin-x86_64"
+    ]
+  },
+  {
     "version": "0.7.0",
     "fecha": "2026-11-12T04:27:51Z",
     "plataformas": [

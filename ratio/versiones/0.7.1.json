@@ -1,0 +1,15 @@
+{
+  "version": "0.7.1",
+  "notes": "Ratio 0.7.1",
+  "pub_date": "2026-12-12T18:37:02Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzNQUFdGUW5kS0g5S21ZUHhaZlhYamhWeFp1UWwyYUV6dmsyNElKSmFXVzZmNUhkSmdsaHBHMjljVStxYXZQSFl6Rm41YTFzNm1veTE3QnVZdUtlUUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwNjE5CWZpbGU6UmF0aW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4xCkdEclh6S2JTVGtwS1hhNXluTHlvdWpxZjZVNzFuREdMZTZrZXVJdHQ5R01Pam1CQVlNZ0RJUUNoZS93eHgvNjZKWjUvY0JMSHd4V3BYcDBWTlQ1RUNnPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/9a52f6e27f30853a1dafe0b685d0878b370c3749/ratio/actualizacion/Ratio-Mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNFpRamdzeEVXNzNQUFdGUW5kS0g5S21ZUHhaZlhYamhWeFp1UWwyYUV6dmsyNElKSmFXVzZmNUhkSmdsaHBHMjljVStxYXZQSFl6Rm41YTFzNm1veTE3QnVZdUtlUUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwNjE5CWZpbGU6UmF0aW8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4xCkdEclh6S2JTVGtwS1hhNXluTHlvdWpxZjZVNzFuREdMZTZrZXVJdHQ5R01Pam1CQVlNZ0RJUUNoZS93eHgvNjZKWjUvY0JMSHd4V3BYcDBWTlQ1RUNnPT0K",
+      "url": "https://raw.githubusercontent.com/ElArmenioSaurio/coequiper-descargas/9a52f6e27f30853a1dafe0b685d0878b370c3749/ratio/actualizacion/Ratio-Mac.app.tar.gz"
+    }
+  }
+}
